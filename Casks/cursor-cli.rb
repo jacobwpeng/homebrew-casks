@@ -1,9 +1,9 @@
 cask "cursor-cli" do
   arch arm: "arm64", intel: "x64"
 
-  version "2026.12.10-878bda3"
-  sha256 arm64_linux:  "7bbcc2c2a3841e71bcab95ea8f209a9ab2b6fd3d6058ec108205b2266eac4e21",
-         x86_64_linux: "e825944a69de0fdc769255a6eecd45c59f803b079019113eb8c2384b9ea2fa5b"
+  version "2026.12.14-b001b4d"
+  sha256 arm64_linux:  "4a99db73671746d5d16e57fec9e99dfdbd3ec93b70282006f3aee45316328f7e",
+         x86_64_linux: "0459f82c985ffd352d80fcdcfd0bd2eb2e7b6de430a99d18e836d4b8c0581aa0"
 
   url "https://downloads.cursor.com/lab/#{version}/linux/#{arch}/agent-cli-package.tar.gz"
   name "Cursor CLI"
